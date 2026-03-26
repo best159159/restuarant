@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Michelin Star Fine Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-text">LUMINA</div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="logo">
+            <a href="#">LUMINA</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Reservation</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content reveal-on-load">
+            <span class="hero-subtitle">Taste the Art of Fine Dining</span>
+            <h1 class="hero-title">Savor Every<br>Moment</h1>
+            <p class="hero-desc">An immersive multi-sensory journey through modern gastronomy.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn-primary">View Menu</a>
+                <a href="#contact" class="btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <p>Scroll to explore</p>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Concept & Awards Section -->
+    <section id="concept" class="concept section-padding">
+        <div class="container text-center split-reveal">
+            <span class="overline text-gold">Philosophy</span>
+            <h2 class="heading-2">Where Art Meets Taste</h2>
+            <p class="concept-text max-w-800 mx-auto mt-30 text-grey">At Lumina, we believe that a truly extraordinary
+                dining experience engages all the senses. Our culinary philosophy marries timeless techniques with
+                avant-garde innovation, utilizing only the absolute highest caliber of ingredients sourced from
+                sustainable purveyors around the globe. Every plate is a carefully constructed masterpiece.</p>
+
+            <div class="awards-strip mt-60">
+                <div class="award-item">
+                    <div class="stars text-gold"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i></div>
+                    <p>Michelin Guide 2024</p>
+                </div>
+                <div class="award-item">
+                    <div class="icon text-gold"><i class="fa-solid fa-award fa-2x"></i></div>
+                    <p>World's 50 Best Restaurants</p>
+                </div>
+                <div class="award-item">
+                    <div class="icon text-gold"><i class="fa-solid fa-wine-glass fa-2x"></i></div>
+                    <p>Wine Spectator Grand Award</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Team combined for length -->
+    <section id="about" class="about section-padding bg-light">
+        <!-- Story -->
+        <div class="container mb-80">
+            <div class="two-col-layout align-center">
+                <div class="col-image from-left scroll-anim">
+                    <div class="image-wrapper with-border hover-zoom shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800&auto=format&fit=crop"
+                            alt="Chef preparing dish">
+                        <div class="floating-badge text-center bg-dark text-white p-20">
+                            <h3 class="text-gold">14</h3>
+                            <p class="small text-uppercase tracking-wider">Years of<br>Excellence</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-text from-right scroll-anim pl-40">
+                    <span class="overline text-gold">Our Story</span>
+                    <h2 class="heading-2 mb-20 text-dark">A Legacy of Innovation</h2>
+                    <p class="text-grey mb-20">What began as an intimate 20-seat bistro in the heart of the city has
+                        evolved into a global destination for epicureans. Lumina was founded with a singular vision: to
+                        challenge the boundaries of flavor while honoring the integrity of each ingredient.</p>
+                    <p class="text-grey mb-30">Every dish tells a story of seasonal landscapes, cultural heritage, and
+                        relentless pursuit of perfection. Welcome to our world.</p>
+                    <a href="#menu" class="link-animate text-dark font-heavy text-uppercase tracking-wider">Discover the
+                        tasting menu <i class="fas fa-long-arrow-alt-right ml-10"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Team -->
+        <div class="container text-center mt-100 scroll-anim fade-up delay-1">
+            <span class="overline text-gold">The Masters</span>
+            <h2 class="heading-2 text-dark mb-50">Meet Our Visionaries</h2>
+
+            <div class="team-grid">
+                <!-- Chef 1 -->
+                <div class="team-card hover-lift shadow-sm">
+                    <div class="team-img overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?q=80&w=600&auto=format&fit=crop"
+                            alt="Executive Chef" class="trans-slow">
+                        <div class="social-overlay trans">
+                            <a href="#" class="text-white mx-10"><i class="fab fa-instagram fa-lg"></i></a>
+                            <a href="#" class="text-white mx-10"><i class="fab fa-twitter fa-lg"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info p-30 bg-white">
+                        <h3 class="font-heading text-dark mb-5">Alexander Sterling</h3>
+                        <p class="role text-gold text-sm text-uppercase tracking-wider mb-15">Executive Chef</p>
+                        <p class="bio text-grey text-sm">With 20 years in Michelin-starred kitchens across Paris and
+                            Tokyo, Alexander crafts the vision of Lumina.</p>
+                    </div>
+                </div>
+                <!-- Chef 2 -->
+                <div class="team-card hover-lift shadow-sm" style="transform: translateY(30px);">
+                    <div class="team-img overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=600&auto=format&fit=crop"
+                            alt="Head Sommelier" class="trans-slow">
+                        <div class="social-overlay trans">
+                            <a href="#" class="text-white mx-10"><i class="fab fa-instagram fa-lg"></i></a>
+                            <a href="#" class="text-white mx-10"><i class="fab fa-twitter fa-lg"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info p-30 bg-white">
+                        <h3 class="font-heading text-dark mb-5">Isabella Fournier</h3>
+                        <p class="role text-gold text-sm text-uppercase tracking-wider mb-15">Head Sommelier</p>
+                        <p class="bio text-grey text-sm">Curating a cellar of over 10,000 rare vintages, Isabella
+                            ensures the perfect pairing for every course.</p>
+                    </div>
+                </div>
+                <!-- Chef 3 -->
+                <div class="team-card hover-lift shadow-sm" style="transform: translateY(60px);">
+                    <div class="team-img overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=600&auto=format&fit=crop"
+                            alt="Pastry Chef" class="trans-slow">
+                        <div class="social-overlay trans">
+                            <a href="#" class="text-white mx-10"><i class="fab fa-instagram fa-lg"></i></a>
+                            <a href="#" class="text-white mx-10"><i class="fab fa-twitter fa-lg"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info p-30 bg-white">
+                        <h3 class="font-heading text-dark mb-5">Julian Vance</h3>
+                        <p class="role text-gold text-sm text-uppercase tracking-wider mb-15">Executive Pastry Chef</p>
+                        <p class="bio text-grey text-sm">An artist of sugar and chocolate, Julian's avant-garde desserts
+                            provide a theatrical conclusion to the meal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Enhanced) -->
+    <section id="menu" class="menu section-padding bg-dark">
+        <div class="container relative z-10">
+            <div class="text-center scroll-anim fade-up mb-60">
+                <span class="overline text-gold">Tasting Journey</span>
+                <h2 class="heading-2 text-white">The Menus</h2>
+                <p class="text-light max-w-600 mx-auto mt-20">Our menus change with the micro-seasons, reflecting
+                    nature's immediate offerings and peak ripeness.</p>
+            </div>
+
+            <!-- Focus Item (Featured) -->
+            <div
+                class="featured-dish scroll-anim zoom-in mb-80 bg-black p-30 rounded-lg flex gap-40 align-center border-gold-subtle">
+                <div class="featured-img w-50 overflow-hidden rounded">
+                    <img src="images/menu_steak_1772728323893.png" alt="Signature Ribeye"
+                        class="w-100 hover-zoom trans-slow">
+                </div>
+                <div class="featured-info w-50 text-left">
+                    <span class="text-gold text-uppercase tracking-wider text-sm font-heavy block mb-10"><i
+                            class="fa fa-fire text-red"></i> Signature Course</span>
+                    <h3 class="font-heading text-white text-3xl mb-15">A5 Wagyu & Winter Truffle</h3>
+                    <p class="text-light mb-20 line-height-large">Wood-fired Miyazaki wagyu cooked over binchotan
+                        charcoal, served with smoked maitake mushrooms, deeply concentrated bone marrow jus, and shaved
+                        Alba white truffle.</p>
+                    <span class="text-gold font-body text-xl font-heavy">$125</span>
+                </div>
+            </div>
+
+            <!-- Filter -->
+            <div class="menu-controls scroll-anim fade-up delay-1 justify-center flex flex-wrap gap-20 mb-60">
+                <button class="filter-btn active trans" data-filter="all">Tasting Menu</button>
+                <button class="filter-btn trans" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn trans" data-filter="mains">Main Courses</button>
+                <button class="filter-btn trans" data-filter="desserts">Desserts</button>
+                <button class="filter-btn trans" data-filter="drinks">Beverages</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-items scroll-anim fade-up delay-2 grid gap-40 mt-30">
+                <!-- Apps -->
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans appetizers" data-category="appetizers" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?q=80&w=600&auto=format&fit=crop"
+                             alt="Tartare" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">Wagyu Tartare</h4>
+                            <span class="text-gold font-heavy text-xl">$32</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">Hand-chopped eye of round, cured quail egg yolk, oscietra caviar, wild micro-herbs, hickory smoke.</p>
+                    </div>
+                </div>
+
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans appetizers" data-category="appetizers" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?q=80&w=600&auto=format&fit=crop"
+                             alt="Scallop" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">Hokkaido Scallop Crudo</h4>
+                            <span class="text-gold font-heavy text-xl">$28</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">Yuzu kosho, finger lime, white soy, delicate shiso oil, squid ink tuile.</p>
+                    </div>
+                </div>
+
+                <!-- Mains -->
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans mains" data-category="mains" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="images/menu_salmon_1772728304635.png"
+                             alt="Salmon" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">King Salmon</h4>
+                            <span class="text-gold font-heavy text-xl">$46</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">Slow-poached Skuna Bay salmon, charred asparagus stalks, rich meyer lemon beurre blanc.</p>
+                    </div>
+                </div>
+
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans mains" data-category="mains" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop"
+                             alt="Duck" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">Dry-Aged Duck Breast</h4>
+                            <span class="text-gold font-heavy text-xl">$52</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">14-day lavender aged duck, cherry gastrique, sunchoke puree, caramelized endive.</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans desserts" data-category="desserts" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop"
+                             alt="Cake" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">Smoked Chocolate</h4>
+                            <span class="text-gold font-heavy text-xl">$22</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">Valrhona 70% dark chocolate mousse, smoked sea salt flakes, Madagascar vanilla bean gelato.</p>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item flex-col bg-black rounded-lg shadow-xl overflow-hidden border-gold-subtle group trans drinks" data-category="drinks" style="display: flex;">
+                    <div class="overflow-hidden w-full" style="height: 250px;">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=600&auto=format&fit=crop"
+                             alt="Cocktail" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    </div>
+                    <div class="p-30 flex-1 flex flex-col justify-center">
+                        <div class="flex justify-between align-center mb-15">
+                            <h4 class="text-white font-heading text-2xl">Midnight in Paris</h4>
+                            <span class="text-gold font-heavy text-xl">$18</span>
+                        </div>
+                        <p class="text-grey text-sm line-height-large">Hennessy VSOP, blackberry reduction, fresh lemon juice, topped with champagne foam.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-60 scroll-anim fade-up">
+                <a href="sample-menu.pdf" target="_blank" class="btn-outline-gold"><i class="fa fa-download mr-10"></i>
+                    Download Full Menu Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry Image Gallery -->
+    <section id="gallery" class="gallery section-padding bg-black overflow-hidden relative">
+        <div
+            class="decor-text-bg opacity-10 font-heading text-white absolute left-0 top-10 text-9xl pointer-events-none whitespace-nowrap z-0">
+            VISUAL TASTE VISUAL TASTE</div>
+        <div class="container-fluid z-10 relative">
+            <div class="text-center scroll-anim pb-50">
+                <span class="overline text-gold">Atmosphere</span>
+                <h2 class="heading-2 text-white">Visual Experience</h2>
+                <div class="divider bg-gold mx-auto w-100 h-2 mt-20 mb-20"></div>
+            </div>
+
+            <div class="masonry-grid px-20">
+                <div class="masonry-item tall group overflow-hidden relative rounded-lg scroll-anim fade-up">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop"
+                        alt="Inside" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    <div
+                        class="overlay absolute inset-0 bg-overlay flex justify-center align-center opacity-0 group-hover-opacity-100 trans">
+                        <span class="text-white font-heading text-2xl tracking-wide border-y border-gold py-10">The
+                            Dining Room</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item group overflow-hidden relative rounded-lg scroll-anim fade-up delay-1">
+                    <img src="images/menu_salmon_1772728304635.png" alt="Salmon"
+                        class="w-full h-full object-cover trans-slow group-hover-scale">
+                    <div
+                        class="overlay absolute inset-0 bg-overlay flex justify-center align-center opacity-0 group-hover-opacity-100 trans">
+                        <span class="text-white font-heading text-2xl tracking-wide border-y border-gold py-10">Plating
+                            Precision</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item wide group overflow-hidden relative rounded-lg scroll-anim fade-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1000&auto=format&fit=crop"
+                        alt="Wine" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    <div
+                        class="overlay absolute inset-0 bg-overlay flex justify-center align-center opacity-0 group-hover-opacity-100 trans">
+                        <span class="text-white font-heading text-2xl tracking-wide border-y border-gold py-10">Ambient
+                            Settings</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item tall group overflow-hidden relative rounded-lg scroll-anim fade-up">
+                    <img src="images/hero_image_1772728284815.png" alt="Restaurant interior"
+                        class="w-full h-full object-cover trans-slow group-hover-scale">
+                    <div
+                        class="overlay absolute inset-0 bg-overlay flex justify-center align-center opacity-0 group-hover-opacity-100 trans">
+                        <span
+                            class="text-white font-heading text-2xl tracking-wide border-y border-gold py-10">Elegance</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item group overflow-hidden relative rounded-lg scroll-anim fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?q=80&w=800&auto=format&fit=crop"
+                        alt="Mixology" class="w-full h-full object-cover trans-slow group-hover-scale">
+                    <div
+                        class="overlay absolute inset-0 bg-overlay flex justify-center align-center opacity-0 group-hover-opacity-100 trans">
+                        <span
+                            class="text-white font-heading text-2xl tracking-wide border-y border-gold py-10">Mixology</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding bg-light text-center relative parallax-bg"
+        style="background-image: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop'); background-attachment: fixed;">
+        <div class="container scroll-anim fade-up">
+            <i class="fas fa-quote-right text-gold fa-3x mb-30 opacity-50"></i>
+            <div class="testimonial-content max-w-800 mx-auto">
+                <p class="font-heading italic text-3xl text-dark mb-40 line-height-large">"An absolute triumph. Every
+                    course was a revelation of flavor and texture. Lumina has redefined what fine dining means in this
+                    city, proving that art and sustenance are one and the same."</p>
+                <div class="author-block">
+                    <h5 class="text-dark font-heavy text-uppercase tracking-wider">Jonathan Gold</h5>
+                    <span class="text-gold text-sm font-italic">Food Critic, The Culinary Times</span>
+                </div>
+            </div>
+
+            <div class="slider-dots flex justify-center gap-10 mt-40">
+                <span class="dot active w-10 h-10 bg-gold rounded-full cursor-pointer trans hover-bg-dark"></span>
+                <span class="dot w-10 h-10 bg-grey rounded-full cursor-pointer trans hover-bg-gold"></span>
+                <span class="dot w-10 h-10 bg-grey rounded-full cursor-pointer trans hover-bg-gold"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation -->
+    <section id="contact" class="contact section-padding bg-dark relative wrapper-top-wave">
+        <div class="container z-10 relative">
+            <div class="text-center scroll-anim fade-up mb-60">
+                <span class="overline text-gold">Join Us</span>
+                <h2 class="heading-2 text-white">Make a Reservation</h2>
+                <p class="text-light mt-20 max-w-600 mx-auto">Reservations are highly recommended. We accept party sizes
+                    up to 6 online. For larger parties or private events, please contact us directly.</p>
+            </div>
+
+            <div class="reservation-grid grid gap-40 max-w-1200 mx-auto scroll-anim fade-up delay-1">
+                <!-- Form -->
+                <div
+                    class="reservation-form bg-black p-50 rounded-lg border-gold-subtle shadow-2xl relative overflow-hidden">
+                    <div
+                        class="corner-ribbon bg-gold text-dark text-xs font-heavy tracking-wider transform-rotate uppercase">
+                        Open Daily</div>
+                    <form id="bookForm">
+                        <div class="grid col-2 gap-20 mb-20">
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-user absolute left-0 bottom-15 text-gold"></i>
+                                <input type="text" id="name"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body"
+                                    placeholder="Full Name" required>
+                            </div>
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-envelope absolute left-0 bottom-15 text-gold"></i>
+                                <input type="email" id="email"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body"
+                                    placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <div class="grid col-2 gap-20 mb-20">
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-phone-alt absolute left-0 bottom-15 text-gold"></i>
+                                <input type="tel" id="phone"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body"
+                                    placeholder="Phone Number" required>
+                            </div>
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-users absolute left-0 bottom-15 text-gold"></i>
+                                <select id="guests"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body appearance-none cursor-pointer"
+                                    required>
+                                    <option value="" class="text-dark bg-light" disabled selected>Number of Guests
+                                    </option>
+                                    <option value="1" class="text-dark bg-light">1 Guest</option>
+                                    <option value="2" class="text-dark bg-light">2 Guests</option>
+                                    <option value="3" class="text-dark bg-light">3 Guests</option>
+                                    <option value="4" class="text-dark bg-light">4 Guests</option>
+                                    <option value="5" class="text-dark bg-light">5 Guests</option>
+                                    <option value="6" class="text-dark bg-light">6 Guests (Max Online)</option>
+                                </select>
+                                <i
+                                    class="fas fa-chevron-down absolute right-0 bottom-15 text-gold pointer-events-none text-xs"></i>
+                            </div>
+                        </div>
+                        <div class="grid col-2 gap-20 mb-30">
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-calendar-alt absolute left-0 bottom-15 text-gold"></i>
+                                <input type="date" id="date"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body cursor-pointer color-scheme-dark"
+                                    required>
+                            </div>
+                            <div class="input-wrap relative input-underline">
+                                <i class="fas fa-clock absolute left-0 bottom-15 text-gold"></i>
+                                <input type="time" id="time"
+                                    class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body cursor-pointer color-scheme-dark"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="input-wrap relative input-underline mb-40">
+                            <i class="fas fa-pen absolute left-0 top-15 text-gold"></i>
+                            <textarea id="message" rows="3"
+                                class="w-full bg-transparent border-b border-grey text-white py-15 pl-30 focus-border-gold outline-none trans font-body resize-none"
+                                placeholder="Special Requests, Allergies, or Celebrations?"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="btn-primary w-full text-center py-20 font-heavy tracking-wide text-lg"
+                            id="submitBtn">Confirm Booking</button>
+                    </form>
+                </div>
+
+                <!-- Info & Map -->
+                <div class="contact-details flex flex-col gap-30">
+                    <div class="map-container rounded-lg overflow-hidden shadow-xl border border-gray-800"
+                        style="height: 250px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x80858064a50d27ad%3A0xcb1b5e3a89e47264!2sThe%20French%20Laundry!5e0!3m2!1sen!2sus!4v1709424838618!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <div class="info-blocks grid col-2 gap-30 mt-20">
+                        <div class="info-item border-l border-gold pl-20">
+                            <h4 class="text-white font-heading text-xl mb-10"><i
+                                    class="fas fa-map-marker-alt text-gold mr-10"></i> Location</h4>
+                            <p class="text-light text-sm line-height-large">123 Culinary Boulevard<br>Manhattan, NY
+                                10001</p>
+                        </div>
+                        <div class="info-item border-l border-gold pl-20">
+                            <h4 class="text-white font-heading text-xl mb-10"><i
+                                    class="fas fa-clock text-gold mr-10"></i> Hours</h4>
+                            <p class="text-light text-sm line-height-large">Tue - Sun: 5:00 PM - 11:00 PM<br><span
+                                    class="text-gold font-italic">Closed Mondays</span></p>
+                        </div>
+                        <div class="info-item border-l border-gold pl-20">
+                            <h4 class="text-white font-heading text-xl mb-10"><i
+                                    class="fas fa-phone-alt text-gold mr-10"></i> Contact</h4>
+                            <p class="text-light text-sm line-height-large">+1 (555) 123-4567<br>reservations@lumina.com
+                            </p>
+                        </div>
+                        <div class="info-item border-l border-gold pl-20">
+                            <h4 class="text-white font-heading text-xl mb-10"><i class="fas fa-car text-gold mr-10"></i>
+                                Parking</h4>
+                            <p class="text-light text-sm line-height-large">Valet parking available at the main entrance
+                                for $20.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Sticky Reserve Button -->
+    <a href="#contact" class="mobile-sticky-btn">Reserve Table</a>
+
+    <!-- Footer -->
+    <footer class="bg-black py-80 border-t border-gray-900 border-opacity-50">
+        <div class="container text-center">
+            <div class="footer-logo mb-40">
+                <a href="#" class="font-heading text-gold text-4xl tracking-widest text-uppercase">LUMINA</a>
+                <p class="text-grey text-sm mt-10 tracking-widest text-uppercase">Est. 2010</p>
+            </div>
+
+            <div class="newsletter-box max-w-600 mx-auto mb-60 relative">
+                <p class="text-light mb-20">Subscribe to our newsletter for exclusive tasting events.</p>
+                <div class="flex">
+                    <input type="email" placeholder="Email Address"
+                        class="w-80 bg-transparent border-b border-grey text-white py-15 px-20 focus-border-gold outline-none font-body text-center">
+                    <button class="w-20 bg-transparent border-b border-grey text-gold hover-text-white trans"><i
+                            class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="social-links flex justify-center gap-20 mb-40">
+                <a href="#"
+                    class="w-40 h-40 rounded-full border border-gray-800 flex justify-center align-center text-grey hover-border-gold hover-text-gold trans"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="#"
+                    class="w-40 h-40 rounded-full border border-gray-800 flex justify-center align-center text-grey hover-border-gold hover-text-gold trans"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"
+                    class="w-40 h-40 rounded-full border border-gray-800 flex justify-center align-center text-grey hover-border-gold hover-text-gold trans"><i
+                        class="fab fa-tripadvisor"></i></a>
+            </div>
+
+            <div
+                class="footer-bottom border-t border-gray-900 pt-30 flex justify-between align-center text-xs text-grey font-body uppercase tracking-wider">
+                <p>&copy; 2026 LUMINA RESTAURANT.</p>
+                <div class="legal-links flex gap-20">
+                    <a href="#" class="hover-text-gold trans">Privacy</a>
+                    <a href="#" class="hover-text-gold trans">Terms</a>
+                    <a href="#" class="hover-text-gold trans">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
